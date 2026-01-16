@@ -51,11 +51,11 @@ const UpdateProfilePhoto = () => {
       fileData.append("file", photoFile);
       fileData.append("upload_preset", "user_profiles");
       //! Change your cloud name instead of my cloud name
-      fileData.append("cloud_name", "rohitadhav");
+      fileData.append("cloud_name", "drkxsnjrh");
 
       //* Step-3: Send the fileData to the cloundinary
       let imageData = await axios.post(
-        "https://api.cloudinary.com/v1_1/rohitadhav/image/upload",
+        "https://api.cloudinary.com/v1_1/drkxsnjrh/image/upload",
         fileData,
         {
           onUploadProgress: (progressEvent) => {
